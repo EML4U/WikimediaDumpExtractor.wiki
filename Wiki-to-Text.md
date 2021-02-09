@@ -19,7 +19,7 @@ do
   FILE="$(basename -- $FILEPATH)"
 
   # Convert from wiki-markup to plain text
-  pandoc --filter pandoc-citeproc -f mediawiki -t plain -o $OUTDIR/$FILE $INDIR/$FILE
+  pandoc -f mediawiki -t plain -o $OUTDIR/$FILE $INDIR/$FILE
 
   # Remove markers [1]
   sed -i 's/\[[^]]*\]//g' $OUTDIR/$FILE
