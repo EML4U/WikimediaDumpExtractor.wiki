@@ -10,6 +10,9 @@ fi
 INDIR=${1%/}
 OUTDIR=${2%/}
 
+# Create directory if not exists
+mkdir -p $OUTDIR
+
 for FILEPATH in $INDIR/*
 do
   # Only file name
