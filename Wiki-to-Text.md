@@ -28,6 +28,7 @@ do
   sed -i '/^[[:space:]]*$/d' $OUTDIR/$FILE
 done
 
+# https://github.com/EML4U/WikimediaDumpExtractor/wiki/Wiki-to-Text
 # Data Science Group (DICE) at Paderborn University
 # This work has been supported by the German Federal Ministry of Education and Research (BMBF) within the project EML4U under the grant no 01IS19080B.
 ```
