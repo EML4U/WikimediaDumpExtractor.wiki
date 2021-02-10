@@ -1,3 +1,5 @@
+## Bash script (Pandoc, sed)
+
 ```bash
 #!/bin/bash
 
@@ -32,3 +34,8 @@ done
 # Data Science Group (DICE) at Paderborn University
 # This work has been supported by the German Federal Ministry of Education and Research (BMBF) within the project EML4U under the grant no 01IS19080B.
 ```
+
+## Notes
+
+* Slow: Extraction of 699,988 text files takes around 15 hours (13 seconds per text file)
+* Errors: Pandoc 2.11.4 exits sometimes because of parsing errors
